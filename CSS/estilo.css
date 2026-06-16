@@ -1,0 +1,460 @@
+@charset "UTF-8";
+
+/*formatar o comportamento do scroll do html e o scroll-padding*/
+
+html{
+
+ scroll-behavior: smooth; /*a rolagem da página será suave*/
+ scroll-padding: 50px;  /*espaçamento do scroll para não ficar no topo e pegar o lugar do menu*/
+
+}
+
+
+.WRAPPER{
+  display: flex; 
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  
+}
+.tamanhologo{
+  width: 20%;
+
+}
+.boxlogo{
+  background-color: #000000;
+  width: 10%;
+}
+.boxMenu{
+   background-color: rgb(0, 0, 0);
+   width: 90%;
+}
+
+
+
+
+
+/*formatar as sessões , section width , altura maxima , cmc meio e fim*/
+
+section{
+  width: 100%;
+  min-height: 100vh;/* viewport height - altura 100% da tela */
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+#Comeco{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+}
+
+.boxcard{
+width: 20%;
+height:800px;
+background-color: rgb(255, 255, 255);
+margin: 0.9%;
+text-align: center;
+
+}
+
+.tamanhoimg{
+  width: 100%;
+   height: 450px;
+  border-radius: 3%;
+
+}
+
+h1{
+ font-size: 1.8em;
+ font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;;
+
+}
+
+h2{
+  font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;;
+;
+color: gray;
+}
+ p{
+  font-size: medium;
+  font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;;
+  color: rgb(62, 61, 61);
+ }
+
+ .zoom {
+  transition: transform 0.3s ease; /* Suaviza o efeito */
+}
+
+.zoom:hover {
+  transform: scale(1.2); /* Aumenta 20% */
+  border-style: groove;
+  border-width: 3px;
+  border-color: #636262; 
+  border-radius: 3%;
+
+}
+.zoom2 {
+  transition: transform 0.3s ease; /* Suaviza o efeito */
+}
+
+.zoom2:hover {
+  transform: scale(1.2); /* Aumenta 20% */
+ 
+}
+#Meio{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: ba;
+  background-color: rgb(255, 255, 255);
+}
+
+.boxquem{
+    width: 50%;
+    height: 700px;
+   background-color: rgb(255, 255, 255);
+
+
+}
+.tamanhofoto{
+  width:auto;
+  height: 700px;
+  justify-content: center;
+  align-items: center;
+}
+.boxtexto{
+  width: 50%;
+  height: auto;
+  padding: 0%;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+#Fim{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  background-color: rgb(255, 255, 255);
+}
+
+
+
+
+
+
+
+
+
+
+/*borda apenas abaixo da caixa*/
+input{
+  border: none;
+  border-bottom: 2px solid #000000;
+  border-radius: 10px;
+  outline: none;
+  padding: 10px 7px;
+  width:100%;
+  font-size: 16px;
+  text-align: justify;
+
+
+} 
+textarea{
+    
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  padding: 8px 5px;
+  width: 80%;
+  font-size: 16px;
+  border-bottom: 2px solid #000000;
+
+}
+
+
+form{
+    margin: auto;
+    background-color: #000000;
+    width: 50%;
+    border-radius: 30px;
+    padding: 30px 0px 30px 30px;
+    padding-left: 100px;
+    padding-right: 400px;
+}
+.botaoFormulario{
+    background-color: #898989;
+    color: #ffffff;
+    border-radius: 10px;
+    width: 15%;
+    text-align: center;
+}
+label{
+  color: #ffffff;
+  font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
+h5{
+  font-size: 4em;
+  font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+}
+
+/*MENU FIXO*/
+
+
+ .menu-fixo {
+            
+          
+            position: sticky;
+            /*sticky faz com que um elemento fique fixo em uma posição na tela enquanto você rola a página*/
+            top: 0px; /*para ele ficar no topo*/
+
+            z-index: 1000; /*empilhamento. Coloquei um número alto para garantir que ficará acima de todos*/
+            text-align: center;
+            padding: 10px 0; /*margens em cima e embaixo de 10px e zero nas laterais*/
+        }
+
+	   .menu-fixo nav a {
+            margin: 0 15px; /*margens em cima e embaixo de 0px e 15 nas laterais*/
+            text-decoration: none;
+            color: #ffffff;
+           
+           
+        }
+
+/*navegação*/
+
+
+     /*FORMATANDO O MENU*/
+nav{
+	max-width: 100%; /*LARGURA MÁXIMA DE 100% DO DISPOSITIVO*/
+	height: 49px;
+	background-color: #000000;
+   
+}
+
+nav ul{
+	list-style: none;/*Retirando o estilo em lista*/
+	margin:0px;
+	padding:0px;
+	text-align:center;
+}
+
+nav ul li{
+	display: inline-block;	
+	margin-right:70px; 
+}
+
+nav ul li a{
+	padding: 15px;
+	text-decoration: none; 
+  color: #000000;
+	display: block;
+	text-align: center;
+	background-color: #000000;
+   border-radius: 10px;
+   font-family: Century Gothic, Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+nav ul li a:hover {
+  
+	background-color:#ffffff; 
+	transition: all .5s; 
+	border-radius: 10px; 
+    color: #000000;
+   
+}
+
+@media (min-width: 576px){ /*Tamanho da Tela*/ 
+
+  body{
+    background-color: rgb(16, 16, 16);
+  }
+
+}
+
+@media (min-width: 768px){ /*Tamanho da Tela*/ 
+
+  body{
+    background-color: rgb(255, 255, 255);
+  
+  }
+}
+@media (min-width: 992px){
+body{
+  background-color: rgb(255, 255, 255);
+}
+}
+
+@media (min-width: 1200px){ /*Tamanho da Tela*/ 
+
+  body{
+    background-color: rgb(255, 255, 255);
+  }
+
+}
+
+/*BREAKPOINTS TAMANHO DAS CAIXAS*/
+
+  
+@media screen and (min-width : 376px) {
+  .boxcard {
+    display:flex; 
+    flex-wrap:wrap; 
+    justify-content:center;
+    width: 50%;
+    height: auto;
+    margin: 1%;
+    
+  }
+  
+
+  
+   .boxlogo{
+  width: 30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+ }
+.tamanhologo{
+width: 50%;
+height: auto;
+
+
+}
+
+.boxMenu{
+   background-color: rgb(0, 0, 0);
+   width: 90%;
+   
+}
+
+
+}
+
+
+  
+
+@media screen and (min-width : 576px) {
+  .boxcard {
+    display:flex; 
+    flex-wrap:wrap; 
+    justify-content:center;
+    width: 50%;
+    height: auto;
+    margin: 1%;
+    
+   
+    
+  }
+
+   .boxlogo{
+  width: 30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+ }
+.TAMANHOLOGO{
+width: 50%;
+height: auto;
+
+
+}
+}
+  
+
+
+
+@media screen and (min-width : 768px) {
+  .boxcard{
+ width: 20%;
+ height:800px;
+ background-color: rgb(255, 255, 255);
+ margin: 0.9%;
+ text-align: center;
+   
+    
+  }
+   .boxlogo{
+  width: 30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+ }
+  .tamanhologo{
+  width: 20%;}
+
+
+}
+  
+
+
+
+@media screen and (min-width : 992px) {
+  .boxcard{
+ width: 20%; 
+ height:800px;
+ background-color: rgb(255, 255, 255);
+ margin: 0.9%;
+ text-align: center; 
+  }
+
+ 
+     .boxlogo{
+  width: 30%;
+  height: auto;
+  text-align: center;
+  background-color: black;
+    }
+  
+   .tamanhologo{
+  width: 20%;}
+  
+  }
+
+
+
+  
+
+  
+
+
+
+
+
+@media screen and (min-width : 1200px) {
+  .boxcard{
+ width: 20%;
+ height:800px;
+ background-color: rgb(255, 255, 255);
+ margin: 0.9%;
+ text-align: center;
+    
+    
+  }
+  
+
+}
+.boxlogo{
+   background-color: #000000;
+   width: 10%;
+}
+  .TAMANHOLOGO{
+    width: 100%;
+    height: auto;
+  }
